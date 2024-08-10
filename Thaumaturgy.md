@@ -32,6 +32,3 @@ _Take the movement of space from the past, invert it, and apply it to the presen
 Move items through the air using concentrated gravity tunnels
 
 _Take the Gravity Inverter and fine tune it, make it smarter so it knows what objects it should apply to_
-
-# Knick-Knacks
-"Useless" but cool items.
