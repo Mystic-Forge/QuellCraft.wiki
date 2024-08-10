@@ -6,6 +6,7 @@ An artifact is any useful accessory, tool, or item, that uses Thaum.
 
 ### Body swap item
 Type: Item
+
 Save a location and teleport back to it at any time in the future! 
 
 _The tool reaches through the Mystic forge and binds your body at that time to the location it is at in the present. Since holding the body there is a quellic process, it takes thaum to maintain. Teleporting also implies opening a rift for your old body to come to the present, and a rift for sending your present body to Quell Space. This also takes thaum. The further you are from your saved location, the longer this teleportation takes, and your vision will be quelly until you re-appear in the present._
@@ -15,6 +16,7 @@ Cling to cliffs and jump off walls!
 
 ### Thaumic Drill
 An iron pickaxe with absolutely no benefits. Except that it's modular! 
+
 Modules:
 - Quell Capacitor (Increase thaum storage)
 - Extendo Shaft (Reach further)
