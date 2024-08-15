@@ -1,6 +1,13 @@
 # Becoming a Thaumaturge
 Creating mechanisms to manipulate an almost endless supply of energy is the stuff of dreams- but before we can do anything even close to that, we've got to work with the energy we are given. Right now there are crystals that can be charged with quell by energetic events. 
 
+# Processing
+Constructing artifacts will require a bit more infrastructure than a basic crafting grid. 
+
+### Crystal Cutter
+
+### Thaumic Infuser
+
 # Artifacts
 An artifact is any useful accessory, tool, or item, that uses Thaum.
 
