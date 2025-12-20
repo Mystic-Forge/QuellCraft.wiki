@@ -6,7 +6,7 @@ Constructing artifacts will require a bit more infrastructure than a basic craft
 
 ### Crystal Cutter
 
-### Thaumic Infuser
+### Quell Infuser
 Funnels quell directly into an item, charging it. On its own it has a 50% efficiency, losing half of the energy as ambient dissipation. If you are not careful then you may cause a rift to appear.
 
 With the use of focusing systems the infuser can become almost entirely efficient. Such systems depend on what form of quell is being used.
