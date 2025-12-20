@@ -7,6 +7,10 @@ Constructing artifacts will require a bit more infrastructure than a basic craft
 ### Crystal Cutter
 
 ### Thaumic Infuser
+Funnels quell directly into an item, charging it. On its own it has a 50% efficiency, losing half of the energy as ambient dissipation. If you are not careful then you may cause a rift to appear.
+
+### Thaumic Assembler
+Constructs artifacts when provided with the right configuration of ingredients. Requires quell to operate.
 
 # Artifacts
 An artifact is any useful accessory, tool, or item, that uses Thaum.
