@@ -17,6 +17,8 @@ With the use of focusing systems the infuser can become almost entirely efficien
 ### Thaumic Assembler
 Constructs artifacts when provided with the right configuration of ingredients. Requires quell to operate.
 
+A multi-block structure (a 5x5 with the corners chopped off) with 8 inputs around it. When supplied with a blueprint it will configure itself such that the inputs are in fixed locations as defined by the blueprint and the inner tiles will be like conveyor belts which can transport items around from the inputs. Some inputs will change into special machines, like a combiner that takes 2 items and combines them into 1, or an infuser which infuses an item with quell. Once all items are combined, the result can be outputted through the center and taken out with pipes or a hopper.
+
 # Artifacts
 An artifact is any useful accessory, tool, or item, that uses Thaum.
 
