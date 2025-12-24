@@ -1,0 +1,9 @@
+- Quell space has higher concentration of quell, being the only suitable location for extreme crystal infusion
+- Quell space has structures of past thaumaturgists and shattered realms mixed throughout, a good place to find blueprints
+- Sorcery can grant a physical hole through solid objects in the overworld without affecting it directly. Ripping a temporary hole in reality that only sorcerers can see
+- A sorcerer can learn to phase through objects
+- A sorcerer can learn to deal many hits at once by manipulating their past to act
+- Puppetry can be used to duplicate the player and copy their actions with a physical or temporal offset
+- Mobs can be convinced to in-fight with sorcery mind tricks
+- A realm acts as dimensional copy
+- A realm can have its time sped up or slowed down, but only for as much time as it covers.
