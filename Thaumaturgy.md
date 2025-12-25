@@ -5,6 +5,9 @@ Creating mechanisms to manipulate an almost endless supply of energy is the stuf
 Constructing artifacts will require a bit more infrastructure than a basic crafting grid. 
 
 ### Crystal Cutter
+Cut Crystals are a sorcerers bind to Quell, a second heart. It acts as a conduit between your present and past while ensuring you aren't ensnared by distortion. The shape of your crystal describes your personality as a sorcerer.
+
+A crystal cutter is a finely tuned mechanism of great power, requiring immense quantities of Thaum to operate. The structure is large but often broken in its own operation. One or multiple infusers are needed to point towards a raw spectrite stone, the larger the stone the stronger the bind to quell. The to-be sorcerer must be on the brink of death in the final moments of the crystals creation to seal the bind.
 
 ### Quell Infuser
 Funnels quell directly into an item, charging it. On its own it has a 50% efficiency, losing half of the energy as ambient dissipation. If you are not careful then you may cause a rift to appear.
