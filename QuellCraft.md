@@ -1,9 +1,7 @@
 # Todo
 - Crystal position offset does not randomize vertically.
 - Crystals should be waterloggable
-- Add quell space dimension
-  - Make sky black
-  - Remove structures
-  - Fog should be black
-  - Remove clouds
-  - Add bedrock layers
+- Hotbar items get thrown out when clicking them in the Project Desk
+- Chunks need quell content
+- Animate thaumic drill and make it show the modules applied to it
+- Project Desk needs to show the Thaumic Assembler configuration
