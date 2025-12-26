@@ -41,10 +41,11 @@ Cling to cliffs and jump off walls!
 An iron pickaxe with absolutely no benefits. Except that it's modular! 
 
 Modules:
-- Quell Capacitor (Increase thaum storage)
-- Extendo Shaft (Reach further)
-- Rudimentary Rift Ripper (Reach into the past, have a low chance to double drops)
-- Metal Detector (Overlay the location of nearby valuables)
+- Quell Capacitor: Increase thaum storage
+- Extendo Shaft: Reach further
+- Spring Shaft: If the block has nothing behind it then launch the block when mined. Otherwise, launch yourself away from the block
+- Rudimentary Rift Ripper: Reach into the past, have a low chance to double drops
+- Metal Detector: Overlay the location of nearby valuables
 
 ### Gravity Inverter
 A device that you place, supply with thaum, and tune to change gravity around it.
