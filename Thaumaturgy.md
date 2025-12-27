@@ -58,8 +58,15 @@ Finally, after transformations, you can apply your thing to a location. This is 
 
 Collect movement of space, invert it, apply it around the player. The player now has `gravity + -gravity = 0` gravity. Or put simply, a device that disables gravity.
 
-### Gravity Inverter
-A device that you place, supply with thaum, and tune to change gravity around it.
+### Inputs
+**Gravity Extractor**
+Collects spatial movement equivalent to a 3mx3mx3m volume under 1G, or 27Gs.
+
+### Point Inverter
+Using thaum this inverts the input. 1G becomes -1G, 20tps becomes -20tps, etc.
+
+### Spatial Projector
+Projects something into an area. You could project -1G to an area to turn off gravity. If you apply 1G to a 3x3 area then each block will experience (1/(3x3))G less gravity than normal.
 
 _Take the movement of space from the past, invert it, and apply it to the present- what do you get? A negating effect of zero gravity! The more movement you try to transfer to the present, the more thaum is used._
 
