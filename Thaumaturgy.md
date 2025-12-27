@@ -47,6 +47,17 @@ Modules:
 - Rudimentary Rift Ripper: Reach into the past, have a low chance to double drops
 - Metal Detector: Overlay the location of nearby valuables
 
+# Modular Thaumaturgy
+The idea is to have multiple abstract inputs, like "space", "time", "matter", "energy", etc., and then have transformations you apply to these inputs using physical machines. 
+
+The transformations you apply should make some sense by the laws of quell space. For example, you can extract space either in one go by taking a large area and quelling it, or you can take a slice over time to form a volume. 
+
+This input, whatever it may be, must be used as it is produced and can not be stored.
+
+Finally, after transformations, you can apply your thing to a location. This is a bit confusing so let's use an example:
+
+Collect movement of space, invert it, apply it around the player. The player now has `gravity + -gravity = 0` gravity. Or put simply, a device that disables gravity.
+
 ### Gravity Inverter
 A device that you place, supply with thaum, and tune to change gravity around it.
 
