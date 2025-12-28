@@ -5,3 +5,4 @@
 - Chunks need quell content
 - Animate thaumic drill and make it show the modules applied to it
 - Project Desk needs to show the Thaumic Assembler configuration
+- Some kind of blockswap thing from terraria
